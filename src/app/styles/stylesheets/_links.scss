@@ -1,0 +1,70 @@
+@use 'app/styles/themes/custom-color' as theme;
+
+$button-primary: theme.get-color(theme.$u2u-primary, 800);
+$button-primary-hover: theme.get-color(theme.$u2u-primary, 500);
+
+$button-accent: theme.get-color(theme.$u2u-accent, 500);
+$button-accent-hover: theme.get-color(theme.$u2u-accent, 700);
+
+$button-success: theme.get-color(theme.$u2u-success, 800);
+$button-success-hover: theme.get-color(theme.$u2u-success, 500);
+
+a {
+    text-decoration: none;
+    cursor: pointer;
+    color: inherit;
+}
+
+.g-cursor-pointer {
+    cursor: pointer;
+}
+
+.no-click {
+    pointer-events: none;
+}
+
+.icon-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 3px;
+}
+
+.icon-btn--primary {
+    color: #FFF;
+    background-color: $button-primary;
+}
+
+.icon-btn--primary:hover {
+    background-color: $button-primary-hover;
+}
+
+.icon-btn--primary:active {
+    background-color: $button-primary;
+}
+
+.icon-btn--accent {
+    color: #FFF;
+    background-color: $button-accent;
+}
+
+.icon-btn--accent:hover {
+    background-color: $button-accent-hover;
+}
+
+.icon-btn--accent:active {
+    background-color: $button-accent;
+}
+
+.icon-btn--success {
+    color: #FFF;
+    background-color: $button-success;
+}
+
+.icon-btn--success:hover {
+    background-color: $button-success-hover;
+}
+
+.icon-btn--success:active {
+    background-color: $button-success;
+}

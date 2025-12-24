@@ -1,0 +1,101 @@
+@use '@angular/material' as mat;
+
+/* Defining custom typographies */
+/* mat.define-typography-level() function accepts, in order, CSS values for font-size, 
+   line-height, font-weight, font-family, and letter-spacing */
+
+//==============================================================//
+/* Custom typographies */
+
+$u2u-standard-typography: mat.define-typography-config(
+    $headline-5: /* use .headline or .mat-h1 as CSS class */
+        mat.define-typography-level(2rem, 1.4, 500, 'Roboto', 0.015rem),
+    $headline-6: /* use .title or .mat-h2 as CSS class */
+        mat.define-typography-level(2.2rem, 1.4, 400, 'Roboto', 0.015rem),
+    $subtitle-1: /* use .mat-h3 as CSS class */
+        mat.define-typography-level(1.6rem, 1.4, 400, 'Roboto', 0.015rem),
+    $subtitle-2: /* use .mat-body-strong as CSS class */
+        mat.define-typography-level(1.45rem, 1.4, 500, 'Roboto', 0.015rem),
+    $body-1: /* use .mat-body-1 as CSS class */
+        mat.define-typography-level(1.5rem, 1.4, 400, 'Roboto', 0.015rem),
+    $body-2: /* use .mat-body as CSS class */
+        mat.define-typography-level(1.45rem, 1.4, 400, 'Roboto', 0.015rem),
+    $caption: /* use .mat-small or .mat-caption as CSS class */
+        mat.define-typography-level(1.35rem, 1.4, 400, 'Roboto', 0.015rem),
+);
+
+$u2u-custom-typography: (
+   font-size--110:
+      mat.define-typography-level($font-size: 1.1rem),
+   font-size--120:
+      mat.define-typography-level($font-size: 1.2rem),
+   font-size--125:
+      mat.define-typography-level($font-size: 1.25rem),
+   font-size--130:
+      mat.define-typography-level($font-size: 1.3rem),
+   font-size--135:
+      mat.define-typography-level($font-size: 1.35rem),
+   font-size--140:
+      mat.define-typography-level($font-size: 1.4rem),
+   font-size--145:
+      mat.define-typography-level($font-size: 1.45rem),
+   font-size--150:
+      mat.define-typography-level($font-size: 1.5rem),
+   font-size--190:
+      mat.define-typography-level($font-size: 1.9rem),
+   font-size--200:
+      mat.define-typography-level($font-size: 2rem),
+   font-size--250:
+      mat.define-typography-level($font-size: 2.5rem),
+   font-size--400:
+      mat.define-typography-level($font-size: 4rem),
+   font-weight--300:
+      mat.define-typography-level($font-size: 0, $font-weight: 300),
+   font-weight--400:
+      mat.define-typography-level($font-size: 0, $font-weight: 400),
+   font-weight--500:
+      mat.define-typography-level($font-size: 0, $font-weight: 500),
+   form-checkbox:
+      mat.define-typography-level(1.4rem, 1.4, 400, 'Roboto', 0.015rem),
+   form-checkbox-bold:
+      mat.define-typography-level(1.4rem, 1.4, 500, 'Roboto', 0.015rem),
+);
+
+//==============================================================//
+/* Custom typographies for native material components */
+
+$custom-body-typography: /* This is for general text eg. dialog content */
+   mat.define-typography-level(1.45rem, 1.4, 400, 'Roboto', 0.015rem);
+$custom-form-field-typography: 
+   mat.define-typography-level(1.45rem, 1.4, 400, 'Roboto', 0.015rem);
+$custom-button-typography: 
+   mat.define-typography-level(1.4rem, 1.4, 500, 'Roboto', 0.01rem);
+$custom-dialog-header-typography: 
+   mat.define-typography-level(1.8rem, 1.4, 400, 'Roboto', 0.02rem);
+$custom-datepicker-header-typography: 
+   mat.define-typography-level(1.5rem, 1.4, 500, 'Roboto', 0.015rem);
+$custom-tabs-header-typography: 
+   mat.define-typography-level(1.6rem, 1.4, 500, 'Roboto', 0.015rem);
+$custom-table-header-typography: 
+   mat.define-typography-level(1.4rem, 1.4, 500, 'Roboto', 0.015rem);
+$custom-table-content-typography: 
+   mat.define-typography-level(1.35rem, 1.4, 400, 'Roboto', 0.015rem);
+$custom-paginator-typography: 
+   mat.define-typography-level(1.4rem, 1.4, 400, 'Roboto', 0.015rem);
+$custom-expansion-header-typography: 
+   mat.define-typography-level(1.6rem, 1.4, 400, 'Roboto', 0.015rem);
+
+//================================================================
+@forward 'this' show 
+  $u2u-standard-typography,
+  $u2u-custom-typography,
+  $custom-body-typography,
+  $custom-form-field-typography,
+  $custom-button-typography,
+  $custom-dialog-header-typography,
+  $custom-datepicker-header-typography,
+  $custom-tabs-header-typography,
+  $custom-table-header-typography,
+  $custom-table-content-typography,
+  $custom-paginator-typography,
+  $custom-expansion-header-typography;   

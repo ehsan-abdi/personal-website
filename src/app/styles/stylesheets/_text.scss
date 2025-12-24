@@ -1,0 +1,41 @@
+.g-frst-chr-cptl::first-letter {
+    text-transform: uppercase;
+}
+
+.g-txt--nowrap {
+    white-space: nowrap;
+}
+
+.g-txt--pre-line {
+    white-space: pre-line;
+}
+
+.g-txt-algn--cntr {
+    text-align: center;
+}
+
+.g-txt-algn--rght {
+    text-align: right;
+}
+
+.g-txt-algn--jstfy {
+    text-align: justify;
+    text-justify: inter-word;
+}
+
+.g-txt-ovrflw--ellpss {
+    // overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.g-txt-italic {
+    font-style: italic;
+}
+
+.g-one-line-txt {
+    /* Text is shown in one line and the overflow is hidden.
+       If overflow occurs, three dots are added at the end. */
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}

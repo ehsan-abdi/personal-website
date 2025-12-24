@@ -1,0 +1,117 @@
+@use 'app/styles/themes/custom-color' as theme;
+
+$primary800: theme.get-color(theme.$u2u-primary, 800);
+$primary700: theme.get-color(theme.$u2u-primary, 700);
+$primary600: theme.get-color(theme.$u2u-primary, 600);
+$primary50: theme.get-color(theme.$u2u-primary, 50);
+
+$accent600: theme.get-color(theme.$u2u-accent, 600);
+$accent500: theme.get-color(theme.$u2u-accent, 500);
+$accent400: theme.get-color(theme.$u2u-accent, 400);
+$accent300: theme.get-color(theme.$u2u-accent, 300);
+
+/*---------------- Buttons -------------- */
+
+.btn__accent500:hover {
+    background-color: $accent400;
+}
+
+.btn__accent500,
+.btn__accent500:active {
+    border-color: $accent500;
+    background-color: $accent500;
+    color: #FFF;
+}
+
+/*---------------- Headings -------------- */
+h1.h1 {
+    font-size: calc(2.5rem + 1.6vw);
+    text-align: center;
+    margin: 4px 0 48px 0; /* large top margin is not required since block has padding */
+}
+
+h2.h2 {
+    font-size: calc(1.5rem + 1.15vw);
+    font-weight: 500;
+}
+
+h3.h3 {
+    font-size: calc(1.3rem + 0.9vw);
+    font-weight: 400;
+}
+
+/*---------------- Text -------------- */
+.txt--primary {
+    color: $primary800;
+}
+
+.txt--accent {
+    color: $accent600;
+}
+
+.txt--bright {
+    color: #FAEBEF;
+}
+
+.txt--white {
+    color: #FFF;
+}
+
+.txt--link {
+    color: #0066cc;
+}
+
+/*---------------- Containers -------------- */
+.block--primary {
+    background-color: $primary800;
+}
+
+.block--primary-light {
+    background-color: $primary50;
+}
+
+.block--accent {
+    background-color: $accent600;
+}
+
+.block__container {
+    padding: 30px 20px 50px 20px;
+}
+
+@media screen and (max-width: 400px) {
+    .block__container {
+        padding: 20px 15px 50px 15px;
+    }
+}
+
+@media screen and (min-width: 768px) {
+    .block__container {
+        padding: 40px 25px 50px 25px;
+    }
+}
+
+.block__grid {
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* Center items vertically */
+}
+
+@media screen and (min-width: 768px) {
+    .block__grid {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+}
+
+/*---------------- terms & conditions -------------- */
+.terms {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.terms p {
+    font-size: min(calc(1.1rem + 1.4vw), 1.5rem);
+    text-align: left;
+    margin-bottom: 20px;
+}

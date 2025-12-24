@@ -1,0 +1,157 @@
+@use '@angular/material' as mat;
+
+@use 'app/styles/themes/custom-color' as *;
+@use 'app/styles/themes/custom-typography' as *;
+
+/* Read these articles about theming and typography:
+    https://material.angular.io/guide/theming
+    https://material.angular.io/guide/typography
+*/
+
+/* If style duplication warning is issued, see this for help:
+    https://github.com/angular/components/blob/main/guides/duplicate-theming-styles.md
+
+   To disable duplication warning, use:
+    mat.$theme-ignore-duplication-warnings: true;
+*/
+
+/* For full list of all mixins (it is not a comprehensive list), see: 
+   https://github.com/angular/components/blob/main/src/material/core/typography/_all-typography.scss 
+*/
+
+/* List of all typography levels:
+    $headline-1, $headline-2, $headline-3, $headline-4, $headline-5, $headline-6, 
+    $subtitle-1, $subtitle-2, $body-1, $body-2, $caption, $button, $overline
+*/
+
+/* Each component can be styled with 3 APIs for color, typography and density, or styled 
+   with a signle theme API. For example, for MatButton, these are the APIs: 
+    @include mat.button-color(); 
+    @include mat.button-typography(); 
+    @include mat.button-density(); 
+    @include mat.button-theme(); 
+*/
+
+/* Density can be set for each component, if needed. Default density is 0
+   Exmaple: @include mat.button-density(0); 
+*/
+
+//==============================================================//
+/* Create a base theme which includes u2u color palettes and default 
+   typography and density */
+$base-theme: mat.define-light-theme((
+    color: (
+        primary: $u2u-primary,
+        accent: $u2u-accent,
+        warn: $u2u-warn,
+    )
+));
+
+//==============================================================//
+/* Setting the base theme */
+/* To apply a minimum theme level to ALL material components: */
+@include mat.all-component-themes($base-theme);
+/* mat.all-component-typographies() is necessary to apply all standard 
+   typography levels (eg. to enable use of material CSS classes such as
+   .headline, .title, .mat-body, .mat-body-strong etc) */
+@include mat.all-component-typographies($u2u-standard-typography);
+
+/**----------------- CUSTOM TYPOGRAPHIES -----------------------**/
+//==============================================================//
+/* Buttons */
+
+$dash-button-typography: mat.define-typography-config(
+    $button: $custom-button-typography,
+);
+
+@include mat.button-typography($dash-button-typography);
+@include mat.icon-button-typography($dash-button-typography);
+@include mat.fab-typography($dash-button-typography);
+@include mat.button-toggle-typography($dash-button-typography);
+//==============================================================//
+/* Form fields */
+
+$dash-form-field-typography: mat.define-typography-config(
+    $body-1: $custom-form-field-typography,
+);
+
+@include mat.form-field-typography($dash-form-field-typography);
+//==============================================================//
+/* Dropdown lists */
+
+$dash-select-typography: mat.define-typography-config(
+    $subtitle-1: $custom-form-field-typography, /* Dropdown options */
+    $body-1: $custom-form-field-typography, /* Selected option */
+);
+
+@include mat.select-typography($dash-select-typography);
+//==============================================================//
+/* List options */
+
+$dash-option-typography: mat.define-typography-config(
+    $body-1: $custom-form-field-typography, /* List of dropdown options */
+);
+
+@include mat.option-typography($dash-option-typography);
+//==============================================================//
+/* Checkbox & Radio */
+/* Note that checkbox and radio use the same typography */
+
+$dash-check-radio-typography: mat.define-typography-config(
+    $body-2: $custom-form-field-typography,
+);
+
+/* mat.checkbox-typography and mat.radio-typography do the same thing */
+@include mat.checkbox-typography($dash-check-radio-typography);
+//==============================================================//
+/* Expansion panel */
+
+$dash-expansion-typography: mat.define-typography-config(
+    $subtitle-2: $custom-expansion-header-typography, /* Panel header */
+    $body-2: $custom-body-typography, /* Panel content */
+);
+
+@include mat.expansion-typography($dash-expansion-typography);
+//==============================================================//
+/* Datepicker */
+
+$dash-datepicker-typography: mat.define-typography-config(
+    $button: $custom-datepicker-header-typography, /* Only affects year and month titles */
+);
+
+@include mat.datepicker-typography($dash-datepicker-typography);
+//==============================================================//
+/* Dialog */
+
+$dash-dialog-typography: mat.define-typography-config(
+    $headline-6: $custom-dialog-header-typography, /* Dialog title */
+    $body-1: $custom-body-typography, /* Dialog content */
+);
+
+@include mat.dialog-typography($dash-dialog-typography);
+//==============================================================//
+/* Table */
+
+$dash-table-typography: mat.define-typography-config(
+    $subtitle-2: $custom-table-header-typography, /* Table header cells */
+    $body-2: $custom-table-content-typography, /* Table content cells */
+);
+
+@include mat.table-typography($dash-table-typography);
+//==============================================================//
+/* Paginator */
+
+$dash-paginator-typography: mat.define-typography-config(
+    $caption: $custom-paginator-typography,
+);
+
+@include mat.paginator-typography($dash-paginator-typography);
+//==============================================================//
+/* Tabs */
+
+$dash-tabs-typography: mat.define-typography-config(
+    $button: $custom-tabs-header-typography,
+);
+
+@include mat.tabs-typography($dash-tabs-typography);
+//==============================================================//

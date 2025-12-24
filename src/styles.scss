@@ -1,1 +1,23 @@
-/* You can add global styles to this file, and also import other style files */
+/* For guide on how to import in SASS, see https://sass-lang.com/documentation/at-rules/import#index-files */
+/* When a new stylesheet is added to the 'styles' folder, it needs to be imported inside _index.scss */
+@use 'app/styles/normalize' as *;
+@use 'app/styles/stylesheets' as *;
+
+html, body { 
+    height: 100%;
+    margin: auto;
+}
+
+html {
+    font-size: 62.5%;
+}
+
+img {
+    width: 100%;
+}
+
+body {
+    font-size: 1.6rem;
+    font-family: Roboto, "Helvetica Neue", sans-serif;
+    line-height: 1.5;
+}
