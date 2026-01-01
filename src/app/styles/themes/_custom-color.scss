@@ -1,59 +1,58 @@
 
-@use '@angular/material/core/theming' as mat;
+// @use '@angular/material' as mat;
 
-/*-------------------------------------------------------------------------*/
-/* Export everything for other files */
-@forward 'this' show $u2u-primary, $u2u-accent, $u2u-warn, $u2u-success,
-    $u2u-blue, $u2u-teal, $u2u-grey, $u2u-yellow, get-color;
+// /*-------------------------------------------------------------------------*/    
 
-/*-------------------------------------------------------------------------*/    
+// /* For standard color palettes, see:
+//     https://m2.material.io/design/color/the-color-system.html#tools-for-picking-colors
+//     https://m2.material.io/resources/color
+// */
 
-/* For standard color palettes, see:
-    https://m2.material.io/design/color/the-color-system.html#tools-for-picking-colors
-    https://m2.material.io/resources/color
-*/
+// /* Defining color palettes: */
+// /* The four hues (eg. 800, 100, 800, 500) represent, in order: 
+//    the "default" hue, a "lighter" hue, a "darker" hue, and a "text" hue */
+// $u2u-primary: mat.define-palette(mat.$deep-purple-palette, 800, 100, 800, 500);
+// $u2u-accent: mat.define-palette(mat.$pink-palette, 500, A100, A400, 600);
+// $u2u-warn: mat.define-palette(mat.$red-palette, 500, A100, 600, 500);
 
-/* Defining color palettes: */
-/* The four hues (eg. 800, 100, 800, 500) represent, in order: 
-   the "default" hue, a "lighter" hue, a "darker" hue, and a "text" hue */
-$u2u-primary: mat.define-palette(mat.$deep-purple-palette, 800, 100, 800, 500);
-$u2u-accent: mat.define-palette(mat.$pink-palette, 500, A100, A400, 600);
-$u2u-warn: mat.define-palette(mat.$red-palette, 500, A100, 600, 500);
+// $u2u-success: mat.define-palette(mat.$green-palette, A700, 300, 700, 500);
+// $u2u-blue: mat.define-palette(mat.$blue-palette, A700, 300, 700, 500);
+// $u2u-teal: mat.define-palette(mat.$teal-palette, A700, 300, 700, 500);
+// $u2u-grey: mat.define-palette(mat.$grey-palette, 200, 50, 300, 500);
+// $u2u-yellow: mat.define-palette(mat.$yellow-palette, A200, 50, 700, A700);
 
-$u2u-success: mat.define-palette(mat.$green-palette, A700, 300, 700, 500);
-$u2u-blue: mat.define-palette(mat.$blue-palette, A700, 300, 700, 500);
-$u2u-teal: mat.define-palette(mat.$teal-palette, A700, 300, 700, 500);
-$u2u-grey: mat.define-palette(mat.$grey-palette, 200, 50, 300, 500);
-$u2u-yellow: mat.define-palette(mat.$yellow-palette, A200, 50, 700, A700);
+// /*-------------------------------------------------------------------------*/
+// /* Make theme colors available to other scss files */
+// @function get-color($pallete, $hue) {
+//     @return mat.get-color-from-palette($pallete, $hue);
+// }
 
-/*-------------------------------------------------------------------------*/
-/* Make theme colors available to other scss files */
-@function get-color($pallete, $hue) {
-    @return mat.get-color-from-palette($pallete, $hue);
-}
+// /*-------------------------------------------------------------------------*/
+// /* All colors */
 
-/*-------------------------------------------------------------------------*/
-/* All colors */
+// $primary800: get-color($u2u-primary, 800);
+// $accent600: get-color($u2u-accent, 600);
 
-$primary800: get-color($u2u-primary, 800);
-$accent600: get-color($u2u-accent, 600);
+// /*-------------------------------------------------------------------------*/
+// /* Creating a custom palette */
+// // $test-color-palette: (
+// //     50: #2f68ee, 100: #2f68e0, 200: #2f68e1, 300: #2f68e2, 400: #2f68e3,
+// //     500: #2f68e4, 600: #2f68e5, 700: #2f68e6, 800: #2f68e7, 900: #2f68e8,
+// //     contrast: (
+// //         50: #d84315, 100: #d84315, 200: #d84315, 300: #d84315, 400: #d84315,
+// //         500: #d84315, 600: #d84315, 700: #d84315, 800: #d84315, 900: #d84315,
+// //     )
+// // );
+// // $test-palette: mat.define-palette($test-color-palette);
+// // $grey-text-theme: mat.define-light-theme((
+// //     color: (
+// //         primary: $test-palette,
+// //         accent: $test-palette,
+// //         warn: $test-palette,
+// //     )
+// // ));
+// /*-------------------------------------------------------------------------*/
 
-/*-------------------------------------------------------------------------*/
-/* Creating a custom palette */
-// $test-color-palette: (
-//     50: #2f68ee, 100: #2f68e0, 200: #2f68e1, 300: #2f68e2, 400: #2f68e3,
-//     500: #2f68e4, 600: #2f68e5, 700: #2f68e6, 800: #2f68e7, 900: #2f68e8,
-//     contrast: (
-//         50: #d84315, 100: #d84315, 200: #d84315, 300: #d84315, 400: #d84315,
-//         500: #d84315, 600: #d84315, 700: #d84315, 800: #d84315, 900: #d84315,
-//     )
-// );
-// $test-palette: mat.define-palette($test-color-palette);
-// $grey-text-theme: mat.define-light-theme((
-//     color: (
-//         primary: $test-palette,
-//         accent: $test-palette,
-//         warn: $test-palette,
-//     )
-// ));
-/*-------------------------------------------------------------------------*/
+// // /* Export everything for other files */
+// // @forward 'this' show $u2u-primary, $u2u-accent, $u2u-warn, $u2u-success,
+// //     $u2u-blue, $u2u-teal, $u2u-grey, $u2u-yellow, get-color;

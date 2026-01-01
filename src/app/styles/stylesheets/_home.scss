@@ -1,28 +1,3 @@
-@use 'app/styles/themes/custom-color' as theme;
-
-$primary800: theme.get-color(theme.$u2u-primary, 800);
-$primary700: theme.get-color(theme.$u2u-primary, 700);
-$primary600: theme.get-color(theme.$u2u-primary, 600);
-$primary50: theme.get-color(theme.$u2u-primary, 50);
-
-$accent600: theme.get-color(theme.$u2u-accent, 600);
-$accent500: theme.get-color(theme.$u2u-accent, 500);
-$accent400: theme.get-color(theme.$u2u-accent, 400);
-$accent300: theme.get-color(theme.$u2u-accent, 300);
-
-/*---------------- Buttons -------------- */
-
-.btn__accent500:hover {
-    background-color: $accent400;
-}
-
-.btn__accent500,
-.btn__accent500:active {
-    border-color: $accent500;
-    background-color: $accent500;
-    color: #FFF;
-}
-
 /*---------------- Headings -------------- */
 h1.h1 {
     font-size: calc(2.5rem + 1.6vw);
@@ -40,40 +15,7 @@ h3.h3 {
     font-weight: 400;
 }
 
-/*---------------- Text -------------- */
-.txt--primary {
-    color: $primary800;
-}
-
-.txt--accent {
-    color: $accent600;
-}
-
-.txt--bright {
-    color: #FAEBEF;
-}
-
-.txt--white {
-    color: #FFF;
-}
-
-.txt--link {
-    color: #0066cc;
-}
-
 /*---------------- Containers -------------- */
-.block--primary {
-    background-color: $primary800;
-}
-
-.block--primary-light {
-    background-color: $primary50;
-}
-
-.block--accent {
-    background-color: $accent600;
-}
-
 .block__container {
     padding: 30px 20px 50px 20px;
 }
@@ -101,17 +43,4 @@ h3.h3 {
         flex-direction: row;
         justify-content: space-between;
     }
-}
-
-/*---------------- terms & conditions -------------- */
-.terms {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-}
-
-.terms p {
-    font-size: min(calc(1.1rem + 1.4vw), 1.5rem);
-    text-align: left;
-    margin-bottom: 20px;
 }

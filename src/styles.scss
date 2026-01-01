@@ -1,7 +1,21 @@
 /* For guide on how to import in SASS, see https://sass-lang.com/documentation/at-rules/import#index-files */
 /* When a new stylesheet is added to the 'styles' folder, it needs to be imported inside _index.scss */
+@use '@angular/material' as mat;
+@use './app/styles/theme-colors' as theme;
+
 @use 'app/styles/normalize' as *;
 @use 'app/styles/stylesheets' as *;
+
+html {
+  // This emits the CSS variables like --mat-sys-primary
+  @include mat.all-component-themes(theme.$light-theme);
+  
+  // Apply typography separately if prompted during generation
+  @include mat.all-component-typographies(theme.$light-theme);
+
+  // Apply typography to non-Material elements (p, h1, etc.)
+  @include mat.typography-hierarchy(theme.$light-theme);
+}
 
 html, body { 
     height: 100%;
