@@ -206,8 +206,11 @@ $tertiary-palette: map.merge(map.get($_palettes, tertiary), $_rest);
 
 // Define Typography
 $_typography: (
-  brand-family: 'Roboto, sans-serif',
-  plain-family: 'Roboto, sans-serif',
+  brand-family: (Roboto, "Helvetica Neue", sans-serif),
+  plain-family: (Roboto, "Helvetica Neue", sans-serif),
+  bold-weight: 700,
+  medium-weight: 500,
+  regular-weight: 400
 );
 
 // Define Light Theme

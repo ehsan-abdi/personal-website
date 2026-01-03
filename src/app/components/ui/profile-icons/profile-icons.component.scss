@@ -1,0 +1,27 @@
+.profile-icons {
+    display: flex;
+    align-items: center; // Keeps icons vertically centered
+}
+
+.icon-link {
+    display: inline-flex;
+    text-decoration: none;
+    cursor: pointer;
+    margin-right: 10px;
+
+    &:last-child {
+        margin-right: 0;
+    }
+
+    .icon {
+        border-radius: 50%;
+        height: 32px;
+        display: block; // Prevents inline spacing issues
+    }
+
+    .icon-ieee {
+        margin-top: -2px;
+        height: 36px;
+        border-radius: 0; // IEEE logo isn't a circle
+    }
+}

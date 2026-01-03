@@ -1,1 +1,29 @@
-<p>header works!</p>
+<header class="container">
+  <div class="profile-photo">
+    <picture>
+      <!-- WebP images -->
+      <source type="image/webp" srcset="/assets/images/ehsan-abdi.webp" />
+      <!-- PNG images -->
+      <source
+        type="image/png"
+        srcset="
+          /assets/images/ehsan-abdi.png    400w,
+          /assets/images/ehsan-abdi@2x.jpg 800w
+        "
+      />
+      <!-- Fallback for browsers that do not support srcset -->
+      <img
+        class=""
+        src="/assets/images/ehsan-abdi@2x.png"
+        alt="Portrait of Ehsan Abdi"
+      />
+    </picture>
+  </div>
+
+  <div class="profile-info">
+    <h1 class="profile-name">Ehsan Abdi</h1>
+    <p class="profile-titles">PhD, SMIEEE</p>
+    <!-- <p class="profile-titles">PhD, MPhil, MSc, BSc, SMIEEE</p> -->
+    <profile-icons></profile-icons>
+  </div>
+</header>

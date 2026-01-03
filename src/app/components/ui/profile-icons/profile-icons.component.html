@@ -1,0 +1,19 @@
+<div class="profile-icons">
+  @for (link of socialLinks; track link.label) {
+  <a
+    [href]="link.url"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="icon-link"
+    [matTooltip]="link.label"
+    matTooltipPosition="above"
+  >
+    <img
+      [src]="'/assets/icons/' + link.icon"
+      [alt]="link.label"
+      class="icon"
+      [class.icon-ieee]="link.isIeee"
+    />
+  </a>
+  }
+</div>

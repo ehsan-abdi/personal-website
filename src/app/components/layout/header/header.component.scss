@@ -1,0 +1,61 @@
+.container {
+    color: white;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    /* Fallback first */
+    background-image: url("/assets/images/background.png");
+
+    /* Modern browsers override */
+    background-image: image-set(
+    url("/assets/images/background.webp") type("image/webp"),
+    url("/assets/images/background.png") type("image/png")
+    );
+
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;   /* shows as much as fits, crops excess */    
+}
+
+.profile-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 25px;
+}
+
+.profile-photo {
+    margin: 50px 0px 25px 0px;
+    width: 45vw; 
+}
+
+.profile-name {
+    font-size: 2.2rem;
+    margin-bottom: 0;
+}
+
+.profile-titles {
+    font-size: 1.25rem;
+    margin-bottom: 25px;
+}
+
+// ===============================================================
+@media (min-width: 768px) {
+    .container {
+        flex-direction: row;
+        background-image: url("/assets/images/background-desktop.png");
+        
+        background-image: image-set(
+        url("/assets/images/background-desktop.webp") type("image/webp"),
+        url("/assets/images/background-desktop.png") type("image/png")
+        );
+    }
+    .profile-photo {
+        width: 225px;
+        margin: 40px 75px 40px 0px;
+    }  
+}
