@@ -1,23 +1,50 @@
-.container {
+.header {
     color: white;
     width: 100%;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
+    position: relative; // Needed to position the sandwich icon
 
     /* Fallback first */
     background-image: url("/assets/images/background.png");
-
+    
     /* Modern browsers override */
     background-image: image-set(
     url("/assets/images/background.webp") type("image/webp"),
     url("/assets/images/background.png") type("image/png")
     );
-
+    
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;   /* shows as much as fits, crops excess */    
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.mobile-menu-btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    color: white;
+
+    // Resize the button container
+    width: 60px;
+    height: 60px;
+    line-height: 60px;
+
+    // Resize the icon inside
+    mat-icon {
+        font-size: 40px; // Larger icon size
+        width: 40px;     // Must match font-size to stay centered
+        height: 40px;    // Must match font-size to stay centered
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
 }
 
 .profile-info {
@@ -30,7 +57,24 @@
 
 .profile-photo {
     margin: 50px 0px 25px 0px;
-    width: 45vw; 
+    width: 45vw;
+    aspect-ratio: 1 / 1; /* Ensures container is a perfect square */
+    
+    /* The Masking Logic */
+    border-radius: 50%;
+    overflow: hidden;    /* Clips everything inside to the border-radius */
+    
+    /* The White Circle */
+    outline: 2px solid white;
+    outline-offset: -2px;
+}
+
+/* This targets the actual image rendered by the <picture> tag */
+.profile-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Prevents stretching, fills the circle */
+    display: block;
 }
 
 .profile-name {
@@ -43,10 +87,13 @@
     margin-bottom: 25px;
 }
 
+.desktop-nav {
+    display: none;
+}
+
 // ===============================================================
 @media (min-width: 768px) {
-    .container {
-        flex-direction: row;
+    .header {
         background-image: url("/assets/images/background-desktop.png");
         
         background-image: image-set(
@@ -54,8 +101,19 @@
         url("/assets/images/background-desktop.png") type("image/png")
         );
     }
+    .container {
+        flex-direction: row;
+    }
+    .mobile-menu-btn {
+        display: none;
+    }
+    .desktop-nav {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }    
     .profile-photo {
         width: 225px;
         margin: 40px 75px 40px 0px;
-    }  
+    }
 }

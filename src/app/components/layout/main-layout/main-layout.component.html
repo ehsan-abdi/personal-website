@@ -1,7 +1,27 @@
-<header-section></header-section>
+<mat-sidenav-container class="layout-container">
+  <mat-sidenav #sidenav mode="over" [autoFocus]="false" class="mobile-drawer">
+    <mat-nav-list>
+      @for (item of navItems; track item.path) {
+      <a
+        mat-list-item
+        [routerLink]="item.path"
+        routerLinkActive="active-nav"
+        (click)="sidenav.close()"
+      >
+        <mat-icon matListItemIcon>{{ item.icon }}</mat-icon>
+        <span matListItemTitle>{{ item.label }}</span>
+      </a>
+      }
+    </mat-nav-list>
+  </mat-sidenav>
 
-<main class="content">
-  <router-outlet></router-outlet>
-</main>
+  <mat-sidenav-content class="sidenav-content-flex">
+    <header-section (menuToggled)="sidenav.toggle()"></header-section>
 
-<footer></footer>
+    <main class="content-area">
+      <router-outlet></router-outlet>
+    </main>
+
+    <footer></footer>
+  </mat-sidenav-content>
+</mat-sidenav-container>

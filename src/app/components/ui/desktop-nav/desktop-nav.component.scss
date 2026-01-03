@@ -1,0 +1,14 @@
+.desktop-nav {
+    display: flex;
+    gap: 20px;
+    font-size: 1.1rem;
+}
+
+.nav-item {
+    padding-bottom: 5px;
+}
+
+.active-nav {
+    color: var(--mat-sys-inverse-primary);
+    border-bottom: 5px solid var(--mat-sys-inverse-primary);
+}

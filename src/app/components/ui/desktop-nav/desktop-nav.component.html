@@ -1,0 +1,11 @@
+<nav class="desktop-nav">
+  @for (item of navItems; track item.path) {
+  <a
+    mat-button
+    class="nav-item"
+    [routerLink]="item.path"
+    routerLinkActive="active-nav"
+    >{{ item.label }}</a
+  >
+  }
+</nav>

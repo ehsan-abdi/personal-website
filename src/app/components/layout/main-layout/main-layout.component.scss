@@ -1,0 +1,26 @@
+.layout-container {
+  height: 100vh;
+}
+
+// flex: 1 makes this area grow to fill all available space, 
+// pushing the footer to the very bottom.
+.content-area {
+  flex: 1; 
+  padding: 20px;
+}
+
+// This allows the content inside the sidenav to behave as a flex column
+.sidenav-content-flex {
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+}
+
+.mobile-drawer {
+  padding-top: 25px;
+  width: 250px;
+}
+
+.active-nav {
+  background-color: var(--mat-sys-primary-container);
+}
