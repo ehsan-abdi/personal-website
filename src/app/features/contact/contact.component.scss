@@ -1,0 +1,37 @@
+.contact-container {
+  max-width: 600px;
+
+  .contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    
+    mat-form-field { width: 100%; }
+    
+    .form-actions {
+      display: flex;
+      justify-content: flex-end;
+      margin-top: 1rem;
+    }
+  }
+}
+
+.statement {
+  font-size: 1.1rem;
+  margin: 20px 0px 30px 0px;
+  line-height: 1.4;
+}
+
+.form-actions {
+  button {
+    min-width: 140px; // Maintain width so it doesn't shrink when text disappears
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  mat-spinner {
+    // This ensures the spinner matches the button's internal spacing
+    margin: 0 auto;
+  }
+}

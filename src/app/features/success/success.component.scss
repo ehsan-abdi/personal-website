@@ -1,0 +1,35 @@
+.success-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+
+  mat-icon {
+    font-size: 80px;   // Larger icon for impact
+    width: 80px;      // Match width/height to font-size
+    height: 80px;
+    margin-bottom: 1.5rem;
+    opacity: 0.9;
+  }
+
+  h2 {
+    margin-bottom: 1rem;
+    font-weight: 500;
+  }
+
+  p {
+    margin-bottom: 2.5rem;
+    color: var(--mat-sys-on-surface-variant); // Use Material system colors
+    line-height: 1.6;
+
+    strong {
+      color: var(--mat-sys-primary);
+    }
+  }
+
+  button {
+    padding: 0 2rem;
+    border-radius: 20px; // Modern rounded look
+  }
+}

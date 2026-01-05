@@ -1,1 +1,63 @@
-<p>contact works!</p>
+<section class="contact-container body-container">
+  <h2 class="mat-headline-large"><strong>Get in Touch</strong></h2>
+  <p class="statement">
+    Have a question or want to collaborate? Send me a message below.
+  </p>
+
+  <form
+    [formGroup]="contactForm"
+    (ngSubmit)="onSubmit()"
+    class="contact-form"
+    name="contact"
+  >
+    <input type="hidden" name="form-name" value="contact" />
+
+    <p class="hidden-field" hidden>
+      <label
+        >Don’t fill this out if you're human: <input name="bot-field"
+      /></label>
+    </p>
+
+    <mat-form-field appearance="outline">
+      <mat-label>Name</mat-label>
+      <input matInput formControlName="name" name="name" required />
+    </mat-form-field>
+
+    <mat-form-field appearance="outline">
+      <mat-label>Email</mat-label>
+      <input
+        matInput
+        type="email"
+        formControlName="email"
+        name="email"
+        required
+      />
+    </mat-form-field>
+
+    <mat-form-field appearance="outline">
+      <mat-label>Message</mat-label>
+      <textarea
+        matInput
+        formControlName="message"
+        name="message"
+        rows="5"
+        required
+      ></textarea>
+    </mat-form-field>
+
+    <div class="form-actions">
+      <button
+        mat-flat-button
+        color="primary"
+        type="submit"
+        [disabled]="contactForm.invalid || isLoading"
+      >
+        @if (!isLoading) {
+        <span>Send Message</span>
+        } @else {
+        <mat-spinner diameter="24" color="accent"></mat-spinner>
+        }
+      </button>
+    </div>
+  </form>
+</section>

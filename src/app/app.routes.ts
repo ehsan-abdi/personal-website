@@ -31,6 +31,10 @@ export const routes: Routes = [
         path: 'contact', 
         loadComponent: () => import('./features/contact/contact.component').then(m => m.ContactComponent) 
       },
+      { 
+        path: 'success', 
+        loadComponent: () => import('./features/success/success.component').then(m => m.SuccessComponent)
+      },
     ]
   },
   // Catch-all route to redirect unknown paths back to home

@@ -38,3 +38,9 @@ img {
     display: block; // Prevents weird inline spacing at the bottom
     max-width: 100%; // safer than width: 100% for small icons
 }
+
+.body-container {
+    max-width: 800px; /* Limits width for better readability */
+    margin: 0 auto;
+    padding-top: 20px;
+}
