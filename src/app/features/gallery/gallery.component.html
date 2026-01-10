@@ -1,1 +1,15 @@
-<p>gallery works!</p>
+<div class="gallery-grid">
+  @for (photo of photos(); track photo.id) {
+  <div class="photo-card" matRipple (click)="openPhoto(photo)">
+    <img
+      [src]="photo.url"
+      [alt]="'Ehsan Abdi, ' + photo.title"
+      loading="lazy"
+    />
+
+    <div class="hover-overlay">
+      <span class="title">{{ photo.title }}</span>
+    </div>
+  </div>
+  }
+</div>

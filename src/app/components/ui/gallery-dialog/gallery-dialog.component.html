@@ -1,0 +1,11 @@
+<div class="dialog-container" (click)="dialogRef.close()">
+  <img
+    [src]="data.url"
+    [alt]="'Ehsan Abdi, ' + data.title"
+    class="expanded-image"
+  />
+  <div class="caption-panel">
+    <h2>{{ data.title }}</h2>
+    <p>{{ data.description }}</p>
+  </div>
+</div>

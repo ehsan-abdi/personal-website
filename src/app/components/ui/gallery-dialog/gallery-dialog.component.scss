@@ -1,0 +1,53 @@
+/* This is the outer wrapper provided by the Dialog */
+:host {
+  display: flex;
+  justify-content: center;
+}
+
+.dialog-container { 
+    cursor: zoom-out; 
+    padding: 12px 12px 16px 12px;
+    border-radius: 16px;
+    background-color: var(--mat-sys-surface-container-high);
+    
+    /* These properties force the box to shrink to the image width */
+    display: flex;
+    flex-direction: column;
+    width: min-content; /* Key: Shrinks width to the smallest possible content (the image) */
+    margin: 0 auto;
+}
+
+.expanded-image { 
+    display: block;
+    width: auto;
+    height: auto;
+    max-width: 80vw; /* Keeps it responsive on mobile */
+    max-height: 70vh; 
+    border-radius: 12px;
+    box-shadow: var(--mat-sys-level2);
+}
+
+.caption-panel { 
+    margin-top: 16px;
+    text-align: center;
+    /* Since the parent is 'width: min-content', 
+       the 100% here refers to the image width */
+    width: 100%; 
+    box-sizing: border-box;
+}
+
+.caption-panel h2 {
+    margin: 0 0 8px;
+    font: var(--mat-sys-headline-small);
+    color: var(--mat-sys-primary);
+    word-wrap: break-word;
+    white-space: normal; /* Ensures text wraps to multiple lines */
+}
+
+.caption-panel p {
+    margin: 0;
+    font: var(--mat-sys-body-medium);
+    color: var(--mat-sys-on-surface-variant);
+    word-wrap: break-word;
+    white-space: normal;
+}

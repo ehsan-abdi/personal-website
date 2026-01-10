@@ -16,6 +16,8 @@ html {
 
   // IMPORTANT: This applies the theme's background and surface colors to the body
   @include mat.system-level-colors(theme.$light-theme);
+
+  @include mat.system-level-typography(theme.$light-theme);
   
   // Applies Material typography to standard tags (h1, h2, p, etc.)
   @include mat.typography-hierarchy(theme.$light-theme);
