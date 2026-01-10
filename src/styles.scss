@@ -2,7 +2,6 @@
 @use './app/styles/theme-colors' as theme;
 
 @use 'app/styles/normalize' as *;
-@use 'app/styles/stylesheets' as *;
 
 // Core is required for foundation styles (ripples, overlays, etc.)
 @include mat.core();
@@ -39,6 +38,12 @@ body {
 img {
     display: block; // Prevents weird inline spacing at the bottom
     max-width: 100%; // safer than width: 100% for small icons
+}
+
+a {
+    text-decoration: none;
+    cursor: pointer;
+    color: inherit;
 }
 
 .body-container {
