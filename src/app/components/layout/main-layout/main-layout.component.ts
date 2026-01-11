@@ -17,7 +17,7 @@ import { NAV_ITEMS } from 'src/app/core/configs/nav-items.config';
     RouterLink, 
     RouterLinkActive,
     HeaderComponent, 
-    FooterComponent, 
+    FooterComponent,
     MatSidenavModule, 
     MatListModule, 
     MatIconModule
