@@ -1,1 +1,59 @@
-<p>education works!</p>
+<div class="body-container">
+  <h2 class="title mat-headline-large"><strong>Education</strong></h2>
+
+  <div class="timeline">
+    @for (edu of educationHistory; track edu.degree) {
+    <mat-card class="education-card">
+      <div class="card-layout">
+        <div class="content-side">
+          <mat-card-header>
+            <mat-card-title>{{ edu.degree }}</mat-card-title>
+            <mat-card-subtitle
+              >{{ edu.university }} | {{ edu.period }}</mat-card-subtitle
+            >
+          </mat-card-header>
+
+          <mat-card-content>
+            @if (edu.grade) {
+            <p class="standard-text"><strong>Grade:</strong> {{ edu.grade }}</p>
+            } @if (edu.thesisTitle) {
+            <div class="thesis-section">
+              <p class="thesis-label">Thesis:</p>
+              <p class="thesis-text">"{{ edu.thesisTitle }}"</p>
+              <a
+                mat-stroked-button
+                [href]="edu.downloadUrl"
+                target="_blank"
+                class="download-btn"
+              >
+                <mat-icon>download</mat-icon>
+                Download Thesis (PDF)
+              </a>
+            </div>
+            } @if (edu.modules) {
+            <div class="modules-section">
+              <p class="section-label">Selected Modules:</p>
+              <mat-chip-set>
+                @for (module of edu.modules; track module) {
+                <mat-chip class="custom-chip">{{ module }}</mat-chip>
+                }
+              </mat-chip-set>
+            </div>
+            }
+          </mat-card-content>
+        </div>
+
+        <div class="logo-side">
+          <div class="logo-container">
+            <img
+              class="university-logo"
+              [src]="edu.logo"
+              [alt]="edu.university"
+            />
+          </div>
+        </div>
+      </div>
+    </mat-card>
+    }
+  </div>
+</div>

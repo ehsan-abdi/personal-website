@@ -1,0 +1,110 @@
+.title {
+    text-align: center;
+    padding-bottom: 16px;
+}
+
+.education-card {
+  margin-bottom: 24px;
+  padding: 16px 16px;
+  border-radius: 24px;
+  background-color: var(--mat-sys-surface-container-low);
+  border: 1px solid var(--mat-sys-outline-variant);
+
+  @media (max-width: 400px) {
+    padding: 16px 0px;;
+  }  
+}
+
+.card-layout {
+  display: flex;
+  flex-direction: column-reverse; /* Logo on top for mobile */
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+
+  @media (min-width: 768px) {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 32px;
+  }
+}
+
+.content-side {
+  flex: 3; /* Content takes more space */
+}
+
+.logo-side {
+  flex: 1; /* Logo takes less space but stays aligned */
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  width: 100%;
+  min-width: 250px;
+  margin-top: 16px;
+
+  @media (min-width: 768px) {
+    justify-content: flex-end;
+  }
+}
+
+.logo-container {
+  margin-left: 16px;
+  width: 100%;
+  max-width: 250px; /* Increased size */
+  height: auto;
+  object-fit: contain;
+  filter: grayscale(0.2); /* Subtle professional desaturation */
+  transition: filter 0.3s ease;
+
+  &:hover {
+    filter: grayscale(0);
+  }
+}
+
+.university-logo {
+    max-height: 80px;
+}
+
+.modules-section {
+    margin-top: 16px;
+}
+
+/* Typography Adjustments */
+mat-card-title {
+  font: var(--mat-sys-headline-small) !important;
+  margin-bottom: 4px;
+}
+
+/* Grade color changed to match standard text */
+.standard-text {
+  margin-top: 12px;
+  color: var(--mat-sys-on-surface); /* Standard M3 text color */
+  font: var(--mat-sys-body-large);
+}
+
+.thesis-section {
+  margin-top: 20px;
+  padding: 20px;
+  border-left: 4px solid var(--mat-sys-primary-container);
+  background: var(--mat-sys-surface-container-high);
+  border-radius: 0 16px 16px 0;
+}
+
+.thesis-label {
+  font: var(--mat-sys-label-large);
+  color: var(--mat-sys-primary);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.thesis-text {
+  font-family: var(--mat-sys-body-large-font);
+  font-style: italic;
+  margin: 8px 0 16px 0;
+  line-height: 1.5;
+}
+
+.custom-chip {
+  background-color: var(--mat-sys-secondary-container) !important;
+  color: var(--mat-sys-on-secondary-container) !important;
+}
