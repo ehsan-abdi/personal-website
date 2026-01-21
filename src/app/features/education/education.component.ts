@@ -15,6 +15,7 @@ interface EducationEntry {
   thesisTitle?: string;
   downloadUrl?: string;
   grade?: string;
+  awards?: string[];
 }
 
 @Component({
@@ -33,7 +34,7 @@ interface EducationEntry {
 export class EducationComponent {
   educationHistory: EducationEntry[] = [
     {
-      period: 'Sep 2025 - Jul 2026',
+      period: 'Sep 2025 - Jun 2026',
       university: 'University of Cambridge',
       degree: 'Data Science with Machine Learning & AI Career Accelerator',
       logo: 'assets/logos/cambridge-university.svg',
@@ -47,17 +48,17 @@ export class EducationComponent {
     },
     {
       period: 'Sep 2019 – Apr 2021',
-      university: 'Southampton University',
+      university: 'University of Southampton',
       degree: 'MSc in Digital Business',
       logo: 'assets/logos/southampton-university.svg',
       grade: 'High Distinction',
       modules: [
         'Digital Marketing', 
         'Digital Entrepreneurship', 
-        'Web Applications', 
-        'Research Methods', 
         'Science of Social Media', 
-        'Consultancy Skills'
+        'Consultancy Skills',
+        'Web Applications', 
+        'Research Methods'
       ]
     },    
     {
@@ -66,7 +67,11 @@ export class EducationComponent {
       degree: 'PhD in Electrical Engineering',
       logo: 'assets/logos/cambridge-university.svg',
       thesisTitle: 'Modelling and instrumentation of Brushless Doubly-Fed Machines',
-      downloadUrl: 'assets/docs/theses/ehsan-abdi-phd-thesis.pdf'
+      downloadUrl: 'assets/docs/theses/ehsan-abdi-phd-thesis.pdf',
+      awards: [
+        'Innovation in Engineering Award (Runner up) | IET',
+        'PhD Scholarship | Churchill College & Cambridge Overseas Trust',
+      ]
     },
     {
       period: 'Jan 2003 – Dec 2003',
@@ -74,13 +79,18 @@ export class EducationComponent {
       degree: 'MPhil in Electrical Engineering',
       logo: 'assets/logos/cambridge-university.svg',
       thesisTitle: 'Real-time rotor bar current measurements using Bluetooth technology',
-      downloadUrl: 'assets/docs/theses/ehsan-abdi-mphil-thesis.pdf'
+      downloadUrl: 'assets/docs/theses/ehsan-abdi-mphil-thesis.pdf',
+      awards: [
+        'The Scientific Instrument Makers’ Postgraduate Award',
+        'MPhil Scholarship | Cambridge University Engineering Department',
+      ]
     },
     {
       period: 'Sep 1998 – Aug 2002',
       university: 'Sharif University of Technology',
       degree: 'BSc in Electrical and Electronic Engineering',
-      logo: 'assets/logos/sharif-university.svg'
+      logo: 'assets/logos/sharif-university.svg',
+      grade: 'High Distinction',
     }
   ];
 }

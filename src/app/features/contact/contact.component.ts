@@ -36,10 +36,11 @@ export class ContactComponent implements OnInit {
 
   onSubmit() {
     if (this.contactForm.valid) {
-      this.isLoading = true;
-
+      this.isLoading = true;  
+      
       const body = new URLSearchParams();
       body.set('form-name', 'contact');
+      body.set('bot-field', this.contactForm.value.botField || '');
       body.set('name', this.contactForm.value.name);
       body.set('email', this.contactForm.value.email);
       body.set('message', this.contactForm.value.message);

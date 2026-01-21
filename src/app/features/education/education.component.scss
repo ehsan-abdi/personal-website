@@ -108,3 +108,47 @@ mat-card-title {
   background-color: var(--mat-sys-secondary-container) !important;
   color: var(--mat-sys-on-secondary-container) !important;
 }
+
+.awards-section {
+  margin-top: 16px;
+  padding: 16px;
+  background-color: var(--mat-sys-surface-container);
+  border-radius: 16px;
+}
+
+.section-label {
+  font: var(--mat-sys-label-large);
+  color: var(--mat-sys-secondary);
+  margin-bottom: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+}
+
+.awards-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.award-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font: var(--mat-sys-body-large);
+  color: var(--mat-sys-on-surface);
+  margin-bottom: 8px;
+
+  &:last-child {
+    margin-bottom: 0;
+  }
+}
+
+.award-icon {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  font-size: 20px;
+  line-height: 24px;
+  color: var(--mat-sys-secondary);
+  margin-top: 2px;
+}

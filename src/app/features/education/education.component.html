@@ -16,6 +16,19 @@
           <mat-card-content>
             @if (edu.grade) {
             <p class="standard-text"><strong>Grade:</strong> {{ edu.grade }}</p>
+            } @if (edu.awards) {
+            <div class="awards-section">
+              <p class="section-label">Awards & Honors</p>
+
+              <ul class="awards-list">
+                @for (award of edu.awards; track award) {
+                <li class="award-item">
+                  <mat-icon class="award-icon">emoji_events</mat-icon>
+                  <span>{{ award }}</span>
+                </li>
+                }
+              </ul>
+            </div>
             } @if (edu.thesisTitle) {
             <div class="thesis-section">
               <p class="thesis-label">Thesis:</p>
